@@ -1,5 +1,5 @@
 include(cmake/Common.cmake)
-set(ProjectLibrary "lib${ProjectExecutable}")
+set(ProjectLibrary "zef${ProjectExecutable}")
 set(TestProjectTitle "${ProjectTitle}Tests")
 set(ProjectExecutableTestLib "testlib${ProjectExecutable}")
 set(TestProjectExecutable "tests-${ProjectExecutable}")
