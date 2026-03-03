@@ -1,0 +1,17 @@
+# Data Checker
+
+## How to build
+```shell
+cp utils/setup_env_dist utils/setup_env
+# update utils/setup_env using your favourite editor
+
+source utils/setup_env
+mkdir build
+cd build
+
+cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug ..
+# or
+cmake -G Ninja -DCMAKE_BUILD_TYPE=RELEASE ..
+
+ninja
+```

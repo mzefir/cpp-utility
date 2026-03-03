@@ -1,0 +1,26 @@
+{
+	// Use IntelliSense to learn about possible attributes.
+	// Hover to view descriptions of existing attributes.
+	// For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": "Main",
+			"type": "lldb",
+			"request": "launch",
+			"program": "${workspaceFolder}/build/utility",
+			"args": [],
+			"cwd": "${workspaceFolder}/build",
+			"preLaunchTask": "Build Main"
+		},
+		{
+			"name": "Tests",
+			"type": "lldb",
+			"request": "launch",
+			"program": "${workspaceFolder}/build/tests-utility",
+			"args": [],
+			"cwd": "${workspaceFolder}/build",
+			"preLaunchTask": "Build Main"
+		}
+	]
+}
